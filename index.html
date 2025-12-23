@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Веб-разработчик</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+header a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+header a:hover {
+    color: #38bdf8;
+}
+
+/* ===== HERO ===== */
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cbd5f5;
+    line-height: 1.6;
+}
+
+.hero button {
+    margin-top: 30px;
+    background: #38bdf8;
+    color: #020617;
+    border: none;
+    padding: 16px 28px;
+    font-size: 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(56,189,248,0.4);
+}
+
+/* ===== IMAGE ===== */
+.hero img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <strong>ENOTKKE</strong>
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#">Проекты</a>
+        <a href="#">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Я веб-разработчик</h1>
+        <p>
+            Создаю современные, быстрые и красивые сайты.
+            Помогаю людям и бизнесу выглядеть профессионально в интернете.
+        </p>
+
+        <button onclick="goTG()">Написать в Telegram</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="article">
+</section>
+
+<script>
+function goTG() {
+    window.open("https://t.me/enotkke", "_blank");
+}
+</script>
+
+<section class="reviews">
+    <h2>Отзывы</h2>
+
+    <div class="reviews-list">
+        <div class="review">
+            <div class="review-top">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="avatar">
+                <div>
+                    <strong>Алексей</strong>
+                    <div class="stars">★★★★☆ <span>4/5</span></div>
+                </div>
+            </div>
+            <p class="text">Сделал сайт быстро и очень красиво. Рекомендую!</p>
+        </div>
+
+        <div class="review">
+            <div class="review-top">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="avatar">
+                <div>
+                    <strong>Мария</strong>
+                    <div class="stars">★★★★★ <span>5/5</span></div>
+                </div>
+            </div>
+            <p class="text">Хорошая верстка, всё адаптивно под телефон.</p>
+        </div>
+
+        <div class="review">
+            <div class="review-top">
+                <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="avatar">
+                <div>
+                    <strong>Дмитрий</strong>
+                    <div class="stars">★★★★☆ <span>4/5</span></div>
+                </div>
+            </div>
+            <p class="text">Приятно работать, всегда на связи.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+.reviews {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 40px;
+}
+
+.reviews h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.reviews-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.review {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+}
+
+.review-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.review-top img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+}
+
+.stars {
+    color: #facc15;
+    font-size: 18px;
+}
+
+.stars span {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+</style>
+
+</body>
+</html>
